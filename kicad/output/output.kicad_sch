@@ -3335,12 +3335,6 @@
 		(uuid "13156241-9c5c-48a7-967b-c17cab4f07ed")
 	)
 	(junction
-		(at 311.15 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23927383-dea7-49f2-94d9-63cd695f934b")
-	)
-	(junction
 		(at 185.42 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3937,16 +3931,6 @@
 			(type dash)
 		)
 		(uuid "313dcd39-bec3-41c8-83a8-7fa3adb3ce5a")
-	)
-	(wire
-		(pts
-			(xy 311.15 129.54) (xy 313.69 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "325808cc-8e6d-42ad-b03e-44d6e0096d76")
 	)
 	(wire
 		(pts
@@ -4810,7 +4794,7 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 129.54) (xy 311.15 129.54)
+			(xy 306.07 129.54) (xy 313.69 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5643,7 +5627,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CONN_1015K-B103"
+		(property "Footprint" "OHMCODER:PTD904-1015K-B103"
 			(at 180.34 54.61 0)
 			(effects
 				(font
@@ -6996,70 +6980,6 @@
 			(project ""
 				(path "/48845121-7c51-432f-a039-860dc6a2e5ab"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 311.15 129.54 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000060d7f33b")
-		(property "Reference" "#FLG0104"
-			(at 311.15 127.635 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 317.5 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 311.15 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 311.15 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 311.15 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd1239c2-499d-40fb-8bd6-3639a3b6c597")
-		)
-		(instances
-			(project ""
-				(path "/48845121-7c51-432f-a039-860dc6a2e5ab"
-					(reference "#FLG0104")
 					(unit 1)
 				)
 			)

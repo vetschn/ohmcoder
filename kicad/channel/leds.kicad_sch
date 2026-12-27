@@ -1175,6 +1175,24 @@
 					(hide yes)
 				)
 			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
 			(property "ki_keywords" "NPN High Voltage Transistor"
 				(at 0 0 0)
 				(effects
@@ -4038,12 +4056,31 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0.5A Ic, 300V Vce, NPN High Voltage Transistor, SOT-23"
 			(at 109.22 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 109.22 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 109.22 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4273,7 +4310,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060ef0140")
-		(property "Reference" "C?"
+		(property "Reference" "C15"
 			(at 261.4168 20.4216 0)
 			(effects
 				(font
@@ -4326,7 +4363,7 @@
 		(instances
 			(project "channel"
 				(path "/e1cac490-448b-475c-9e7a-92b3f55f618d/00000000-0000-0000-0000-0000617c2b43"
-					(reference "C?")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4405,7 +4442,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060ef751f")
-		(property "Reference" "C?"
+		(property "Reference" "C16"
 			(at 261.4168 33.1216 0)
 			(effects
 				(font
@@ -4458,7 +4495,7 @@
 		(instances
 			(project "channel"
 				(path "/e1cac490-448b-475c-9e7a-92b3f55f618d/00000000-0000-0000-0000-0000617c2b43"
-					(reference "C?")
+					(reference "C16")
 					(unit 1)
 				)
 			)

@@ -1,4 +1,4 @@
 (sym_lib_table
   (version 7)
-  (lib (name "OHMCODER")(type "Legacy")(uri "${KIPRJMOD}/ohmcoder.lib")(options "")(descr ""))
+  (lib (name "OHMCODER")(type "KiCad")(uri "${KIPRJMOD}/ohmcoder.kicad_sym")(options "")(descr ""))
 )

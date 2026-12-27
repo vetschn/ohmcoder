@@ -4340,7 +4340,7 @@
 		(uuid "fe4f4362-b2fa-480c-bd13-e7d23af9a260")
 	)
 	(label "CARRIER"
-		(at 229.87 133.35 0)
+		(at 240.03 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4360,7 +4360,7 @@
 		(uuid "85f7290b-2f5a-40c8-a74c-b0cad914c62b")
 	)
 	(label "PROGRAM"
-		(at 229.87 59.69 0)
+		(at 238.76 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
